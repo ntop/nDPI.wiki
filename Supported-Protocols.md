@@ -1,6 +1,4 @@
-#### Supported Protocols 
-
-For a complete and up-to-date list of supported protocols always check out the [source code](https://github.com/ntop/nDPI/tree/dev/src/lib/protocols).
+For a complete and up-to-date list of supported protocols always check out the [source code](https://github.com/ntop/nDPI/tree/dev/src/lib/protocols)
 
 We are continuously extending nDPI and so far many protocols are supported including:
 
