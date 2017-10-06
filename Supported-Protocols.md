@@ -187,3 +187,8 @@ We are continuously extending nDPI and so far many protocols are supported inclu
 - Twitch
 - KakaoTalk Voice and Chat
 - HotspotShield VPN
+- 1kxun
+- Hangout
+- Mqtt
+- RX
+- COAP
