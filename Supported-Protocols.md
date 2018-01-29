@@ -192,3 +192,5 @@ We are continuously extending nDPI and so far many protocols are supported inclu
 - Mqtt
 - RX
 - COAP
+- Git
+- Diameter
