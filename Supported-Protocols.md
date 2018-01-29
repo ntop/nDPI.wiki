@@ -28,7 +28,6 @@ We are continuously extending nDPI and so far many protocols are supported inclu
 - AppleJuice
 - DirectConnect
 - Socrates
-- WinMX
 - VMware
 - PANDO
 - Filetopia
@@ -65,9 +64,7 @@ We are continuously extending nDPI and so far many protocols are supported inclu
 - QQLive
 - Thunder/Webthunder
 - Soulseek
-- GaduGadu
 - IRC
-- Popo
 - Jabber
 - MSN
 - Oscar
