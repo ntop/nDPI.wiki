@@ -191,3 +191,4 @@ We are continuously extending nDPI and so far many protocols are supported inclu
 - COAP
 - Git
 - Diameter
+- Apache JServ Protocol
