@@ -2,9 +2,9 @@
 <img src="http://www.ntop.org/wp-content/uploads/2015/05/ntop.png" alt="NTOP">
 </p>
 
-#nDPI
+# nDPI
 
-####Open and Extensible LGPLv3 Deep Packet Inspection Library.
+#### Open and Extensible LGPLv3 Deep Packet Inspection Library.
 
 **nDPI** is an ntop-maintained superset of the popular _OpenDPI_ library. Released under the LGPL license, its goal is to extend the original library by adding new protocols that are otherwise available only on the paid version of OpenDPI. In addition to Unix platforms, we also support Windows, in order to provide you a cross-platform DPI experience. Furthermore, we have modified nDPI do be more suitable for traffic monitoring applications, by disabling specific features that slow down the DPI engine while being them un-necessary for network traffic monitoring.
 
